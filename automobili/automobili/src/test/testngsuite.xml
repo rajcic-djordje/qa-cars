@@ -1,0 +1,10 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Testing Ng">
+
+    <test name="PolovniAutomobili">
+        <classes>
+            <class name="com.imi.polovniautomobili.LoginPageTest"></class>
+            <class name="com.imi.polovniautomobili.HomePageTest"></class>
+        </classes>
+    </test>
+</suite>
